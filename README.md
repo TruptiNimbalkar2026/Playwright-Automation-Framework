@@ -287,3 +287,6 @@ This teaches students when each approach is appropriate.
 - SauceDemo uses the same password (`secret_sauce`) for all users.
 - Traces, videos and screenshots are captured only on failure to keep runs fast.
 - Never commit the real `.env`; commit only `.env.example`.
+
+
+This change was made from the feature/login-test branch
